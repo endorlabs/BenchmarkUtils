@@ -12,8 +12,8 @@
  * WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
  * PURPOSE. See the GNU General Public License for more details.
  *
- * @author Sascha Knoop
- * @created 2024
+ * @author Luca Compagna
+ * @created 2026
  */
 package org.owasp.benchmarkutils.score.parsers.sarif;
 
